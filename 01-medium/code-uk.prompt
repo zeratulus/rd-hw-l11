@@ -1,0 +1,5 @@
+Завдання: Імплементувати парсинг даних з новинного сайту "Українська правда", посилання: https://www.pravda.com.ua/.
+Треба зберігати: Назву статті та посилання.
+Приклад верстки статті на цільовому сайті:
+<div class="article_header"><h3><a data-vr-headline="" href="https://epravda.com.ua/svit/prijihali-chomu-rosiyskiy-avtoprom-opinivsya-v-glibokiy-krizi-i-do-chogo-tut-kitay-810128/?_gl=1*1cn7fzb*_ga*OTc2MjMwMzAxLjE3NTQ3MzU2ODc.*_ga_6ELQ7YCNBS*czE3NTQ3MzU2ODYkbzEkZzEkdDE3NTQ3MzU2OTAkajU2JGwwJGgw" target="_blank" data-vr-contentbox-dynamic-hash="395834575">Приїхали. Чому російський автопром опинився в глибокій кризі і до чого тут Китай <span></span></a></h3></div>
+Зберігати отримані дані треба у JSON файл та логувати процес обробки у консоль.

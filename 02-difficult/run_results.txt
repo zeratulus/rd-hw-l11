@@ -1,0 +1,8 @@
+...02-difficult$ python ./bbc_parser.py 
+2025-08-09 14:28:10,038 - INFO - Starting BBC news parsing
+2025-08-09 14:28:10,317 - INFO - Found 25 dundee-card articles
+2025-08-09 14:28:10,320 - INFO - Found 1 westminster-card articles
+2025-08-09 14:28:10,322 - INFO - Found 5 manchester-article articles
+2025-08-09 14:28:10,325 - INFO - Found 36 chester-card articles
+2025-08-09 14:28:10,327 - INFO - Successfully parsed 62 articles
+2025-08-09 14:28:10,327 - INFO - Articles saved to bbc_news_20250809_142810.json

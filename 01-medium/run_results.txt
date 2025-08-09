@@ -1,0 +1,6 @@
+...01-medium$ python ./parse_uk_pravda.py 
+Завантаження сторінки: https://www.pravda.com.ua/
+Парсинг статей...
+Знайдено статей: 124
+Збереження у файл: uk_pravda_articles.json
+Збережено успішно.

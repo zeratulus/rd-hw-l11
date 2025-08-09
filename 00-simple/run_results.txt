@@ -1,0 +1,1 @@
+...00-simple$ python ./parse_uk_pravda.py 
